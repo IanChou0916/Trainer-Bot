@@ -24,7 +24,7 @@ public class Constants {
     public static final int SHOOTER_MOTOR_ID = 6;
     public static final boolean SHOOTER_MOTOR_Inverted = true;
 
-    public static final double DEADBAND = 0.05;
+    public static final double DEADBAND = 0.02;
 
     
     public static final double DRIVE_SPEED = 0.8;
